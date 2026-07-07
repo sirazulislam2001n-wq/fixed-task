@@ -1,0 +1,50 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 2,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783453565.2881718,
+            "stop": 1783453565.3035889
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0005101659999997565,
+                "start": 1783453565.297815,
+                "stop": 1783453565.3025498,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_total_requests():\n        \"\"\"Success criterion 2: total_requests equals the number of log lines.\"\"\"\n        report = _load_report()\n>       assert report.get(\"total_requests\") == 6, (\n            f\"expected total_requests=6, got {report.get('total_requests')}\"\n        )\nE       AssertionError: expected total_requests=6, got 1005\nE       assert 1005 == 6\nE        +  where 1005 = <built-in method get of dict object at 0xffff9a5cb040>('total_requests')\nE        +    where <built-in method get of dict object at 0xffff9a5cb040> = {'top_path': '/index.html', 'total_requests': 1005, 'unique_ips': 3}.get\n\n/tests/test_outputs.py:17: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_report_unique_ips",
+                "status": "passed",
+                "duration": 0.0003135829999996176,
+                "start": 1783453565.3026521,
+                "stop": 1783453565.3030653,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_top_path",
+                "status": "passed",
+                "duration": 0.0002582080000008702,
+                "start": 1783453565.3031416,
+                "stop": 1783453565.3034751,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
